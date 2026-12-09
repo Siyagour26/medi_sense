@@ -1,6 +1,6 @@
 from app.routes.auth import router as auth_router
 from contextlib import asynccontextmanager
-
+from app.routes import symptoms
 from fastapi import FastAPI
 
 from app.config.db import (
@@ -25,6 +25,7 @@ app = FastAPI(
 )
 
 app.include_router(auth_router)
+app.include_router(symptoms.router)
 
 @app.get("/")
 async def home():
