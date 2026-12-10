@@ -1,28 +1,31 @@
 
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-function Home() {
-    return <h1>Welcome to Medi-Sense</h1>;
-}
-
-function Dashboard() {
-    return <h1>Dashboard</h1>;
-}
-
-function SymptomChecker() {
-    return <h1>Symptom Checker</h1>;
-}
+import Home from "./pages/Home";
+import Login from "./pages/Login";
+import Register from "./pages/Register";
+import Dashboard from "./pages/Dashboard";
+import SymptomChecker from "./pages/SymptomChecker";
+import PredictionResult from "./pages/PredictionResult";
+import Treatment from "./pages/Treatment";
+import AyurvedaDoctors from "./pages/AyurvedaDoctors";
+import HomeopathyDoctors from "./pages/HomeopathyDoctors";
+import Profile from "./pages/Profile";
 
 function App() {
     return (
         <BrowserRouter>
             <Routes>
                 <Route path="/" element={<Home />} />
+                <Route path="/login" element={<Login />} />
+                <Route path="/register" element={<Register />} />
                 <Route path="/dashboard" element={<Dashboard />} />
-                <Route
-                    path="/symptom-checker"
-                    element={<SymptomChecker />}
-                />
+                <Route path="/symptom-checker" element={<SymptomChecker />} />
+                <Route path="/prediction-result" element={<PredictionResult />} />
+                <Route path="/treatment" element={<Treatment />} />
+                <Route path="/ayurveda-doctors" element={<AyurvedaDoctors />} />
+                <Route path="/homeopathy-doctors" element={<HomeopathyDoctors />} />
+                <Route path="/profile" element={<Profile />} />
             </Routes>
         </BrowserRouter>
     );
