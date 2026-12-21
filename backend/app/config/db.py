@@ -1,4 +1,3 @@
-
 from dotenv import load_dotenv
 from pymongo import AsyncMongoClient
 import os

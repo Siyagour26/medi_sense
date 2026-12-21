@@ -5,12 +5,12 @@ import Home from "./pages/Home";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Dashboard from "./pages/Dashboard";
-import SymptomChecker from "./pages/SymptomChecker";
 import PredictionResult from "./pages/PredictionResult";
 import Treatment from "./pages/Treatment";
 import AyurvedaDoctors from "./pages/AyurvedaDoctors";
 import HomeopathyDoctors from "./pages/HomeopathyDoctors";
 import Profile from "./pages/Profile";
+import SymptomChecker from "./pages/SymptomChecker";
 
 function App() {
     return (
@@ -26,6 +26,8 @@ function App() {
                 <Route path="/ayurveda-doctors" element={<AyurvedaDoctors />} />
                 <Route path="/homeopathy-doctors" element={<HomeopathyDoctors />} />
                 <Route path="/profile" element={<Profile />} />
+
+                <Route path="*" element={<Home />} />
             </Routes>
         </BrowserRouter>
     );
